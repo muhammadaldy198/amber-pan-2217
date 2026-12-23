@@ -1,10 +1,10 @@
 import os
 
-# Second reserve: rendered-fat class, roast-chicken axis vs pork/dairy.
+# Challenger 1: rendered-fat class, roast-chicken axis vs feta dairy.
 TEXT = (
-    "Fry one egg in a spoon of schmaltz, golden rendered chicken fat: "
-    "the whites blister lacy and crisp, tasting like roast chicken "
-    "skin, while the yolk stays runny."
+    "Fry one egg in 1 tablespoon schmaltz, golden rendered chicken "
+    "fat, 90 seconds: whites blister lacy and crisp like roast "
+    "chicken skin while the yolk stays runny."
 )
 
 
